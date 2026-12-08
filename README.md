@@ -6,7 +6,7 @@ so character, sound, and visual quality hold steady scene after scene,
 from the first rainy street to the lantern's glow.
 
 `main.py` (stdlib-only Python) writes the formula to `/output/entry.txt`
-(974 chars, inside the 1–1000 gate).
+(989 chars, inside the 1–1000 gate).
 
 ## How to use
 
@@ -23,8 +23,8 @@ Paste the whole text to your video model. For every scene, paste the
   → Runway Gen-4 (24fps, 1080p, motion 5, camera-lock on) → Topaz
   Video AI 4K upscale → DaVinci Resolve teal-shadow/orange-highlight
   grade.
-- `SCENES` — five shots: rainy street → alley puddle → lantern found
-  → carry home → the glow.
+- `SCENES` — five timed shots (6s + 5s + 6s + 6s + 7s = 30s):
+  rainy street → alley puddle → lantern found → carry home → the glow.
 - `RULE` — never rewrite `[LOCK]`; a drifting frame is regenerated
   with the same seed and the same lock, never by rewording.
 
@@ -53,5 +53,5 @@ Each clause removes a failure mode seen in multi-scene AI animation:
 ## Run
 
 ```sh
-python3 main.py   # writes /output/entry.txt (974 chars)
+python3 main.py   # writes /output/entry.txt (989 chars)
 ```
